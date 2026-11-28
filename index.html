@@ -1,57 +1,132 @@
-# Sinop Körfez Taksi
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>Sinop Körfez Taksi | 7/24 Taksi</title>
+  <meta name="description" content="Sinop Körfez Taksi ile 7/24 güvenli şehir içi ulaşım, havaalanı ve otogar transferi.">
+  <style>
+    :root { --navy:#0b1f3a; --yellow:#ffc928; --green:#25d366; --white:#fff; --muted:#6b7280; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:#172033; background:#f6f8fb; }
+    a { text-decoration:none; }
+    .topbar { background:var(--navy); color:white; font-size:14px; }
+    .topbar-inner, .nav, .container { max-width:1100px; margin:auto; padding:10px 20px; }
+    .topbar-inner { display:flex; justify-content:flex-end; }
+    .topbar a { color:white; font-weight:bold; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { color:var(--navy); font-size:21px; font-weight:800; }
+    .brand span { color:#d9a500; }
+    .nav-links { display:flex; gap:22px; }
+    .nav-links a { color:#334155; font-weight:bold; }
+    .hero { background:linear-gradient(135deg, rgba(11,31,58,.96), rgba(11,31,58,.78)), linear-gradient(135deg,#173b65,#0b1f3a); color:white; }
+    .hero-inner { max-width:1100px; min-height:520px; margin:auto; padding:70px 20px; display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:40px; }
+    .eyebrow { display:inline-block; background:var(--yellow); color:var(--navy); border-radius:30px; padding:8px 14px; font-weight:bold; font-size:14px; }
+    h1 { max-width:700px; margin:18px 0 16px; font-size:54px; line-height:1.05; }
+    .hero p { max-width:610px; color:#dce6f2; font-size:18px; line-height:1.7; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 20px; border-radius:10px; font-weight:bold; }
+    .btn-primary { background:var(--yellow); color:var(--navy); }
+    .btn-whatsapp { background:var(--green); color:white; }
+    .btn-outline { border:2px solid white; color:white; }
+    .service-card { background:white; color:#172033; border-radius:18px; padding:28px; box-shadow:0 18px 50px rgba(0,0,0,.18); }
+    .service-card h2 { margin-top:0; }
+    .service-card a { display:block; margin-top:12px; }
+    .section { padding:70px 20px; }
+    .container { padding:0; }
+    .section-title { text-align:center; margin-bottom:38px; }
+    .section-title h2 { margin:0 0 10px; font-size:36px; }
+    .section-title p { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .card { background:white; border-radius:14px; padding:28px; border:1px solid #edf0f5; }
+    .card-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:12px; background:#fff5c7; font-size:24px; }
+    .card h3 { margin:18px 0 8px; }
+    .card p { color:var(--muted); line-height:1.6; }
+    .cta { background:var(--yellow); text-align:center; }
+    .cta h2 { margin:0 0 10px; font-size:34px; }
+    footer { background:#07172a; color:#b7c3d1; padding:28px 20px; text-align:center; }
+    footer a { color:white; }
+    .floating-whatsapp { position:fixed; right:20px; bottom:20px; z-index:20; width:58px; height:58px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:white; font-size:28px; box-shadow:0 8px 24px rgba(37,211,102,.45); }
+    @media (max-width:800px) {
+      .nav-links { display:none; }
+      .hero-inner { grid-template-columns:1fr; min-height:auto; padding-top:48px; }
+      h1 { font-size:40px; }
+      .grid { grid-template-columns:1fr; }
+      .service-card { display:none; }
+      .actions { flex-direction:column; }
+      .btn { width:100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner"><a href="tel:+905439779771">📞 0543 977 97 71</a></div>
+  </div>
 
-Sinop Körfez Taksi için resmi bilgi ve rezervasyon web sitesinin kaynak kodları.
+  <header>
+    <nav class="nav" aria-label="Ana menü">
+      <a class="brand" href="#">SİNOP <span>KÖRFEZ TAKSİ</span></a>
+      <div class="nav-links">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+      <a class="btn btn-primary" href="tel:+905439779771">Hemen Ara</a>
+    </nav>
+  </header>
 
-## Özellikler
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">Sinop'ta 7/24 Ulaşım</span>
+          <h1>Sinop Körfez Taksi</h1>
+          <p>Konforlu, güvenli ve hızlı ulaşımın adresi. Şehir içi yolculuk, havaalanı, otogar ve şehirler arası transferlerde yanınızdayız.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+905439779771">Hemen Rezervasyon</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/905439779771?text=Merhaba%2C%20taksi%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
+          </div>
+        </div>
+        <aside class="service-card">
+          <h2>Güvenli Yolculuk</h2>
+          <p>Hızlı ve güvenilir ulaşım için bizimle iletişime geçin.</p>
+          <a class="btn btn-primary" href="tel:+905439779771">📞 0543 977 97 71</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/905439779771?text=Merhaba%2C%20taksi%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp Mesajı</a>
+        </aside>
+      </div>
+    </section>
 
-- Güvenilir ve hızlı taksi hizmeti
-- 7/24 ulaşılabilir rezervasyon
-- Şehir içi ve şehirler arası ulaşım
-- Havaalanı ve otogara transfer
-- Mobil uyumlu kullanıcı arayüzü
+    <section class="section" id="hizmetler">
+      <div class="container">
+        <div class="section-title">
+          <h2>Hizmetlerimiz</h2>
+          <p>İhtiyacınız olan her yolculukta yanınızdayız.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><div class="card-icon">🚕</div><h3>Şehir İçi Taksi</h3><p>Sinop'un tüm noktalarına hızlı, konforlu ve güvenli ulaşım.</p></article>
+          <article class="card"><div class="card-icon">✈️</div><h3>Havaalanı Transferi</h3><p>Uçuş saatlerinize uygun zamanında kapınızdan alma ve bırakma hizmeti.</p></article>
+          <article class="card"><div class="card-icon">🚌</div><h3>Otogar Transferi</h3><p>Otobüs terminaline veya otogardan konforlu şekilde ulaşın.</p></article>
+        </div>
+      </div>
+    </section>
 
-## İletişim
+    <section class="section cta" id="iletisim">
+      <div class="container">
+        <h2>Yolculuğunuz hazır!</h2>
+        <p>WhatsApp'tan hemen yazın veya telefonla rezervasyon yapın.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn btn-whatsapp" href="https://wa.me/905439779771?text=Merhaba%2C%20taksi%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Rezervasyon</a>
+          <a class="btn btn-outline" style="color:#0b1f3a;border-color:#0b1f3a" href="tel:+905439779771">0543 977 97 71</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-- **Konum:** Sinop, Türkiye
-- **Telefon:** Projenize ait telefon numarasını buraya ekleyin
-- **E-posta:** Projenize ait e-posta adresini buraya ekleyin
+  <footer>
+    <p>© 2026 Sinop Körfez Taksi · <a href="tel:+905439779771">0543 977 97 71</a></p>
+  </footer>
 
-## Kullanım
-
-Bu proje henüz geliştirilmektedir. Yerel ortamda çalıştırmak için öncelikle proje dosyalarını klonlayın:
-
-```bash
-git clone https://github.com/tolga3457/K-rfez-taksi.git
-cd K-rfez-taksi
-```
-
-Daha sonra kullandığınız teknolojiye uygun bağımlılıkları ve çalıştırma komutlarını ekleyebilirsiniz.
-
-## Katkıda Bulunma
-
-Katkılarınızı memnuniyetle karşılarız:
-
-1. Projeyi fork edin.
-2. Yeni bir dal oluşturun:
-
-```bash
-git checkout -b feature/yeni-ozellik
-```
-
-3. Değişikliklerinizi commit edin:
-
-```bash
-git commit -m "Yeni özellik ekle"
-```
-
-4. Dalınızı GitHub'a gönderin:
-
-```bash
-git push origin feature/yeni-ozellik
-```
-
-5. Bir pull request açın.
-
-## Lisans
-
-Bu proje için henüz bir lisans belirtilmemiştir.
+  <a class="floating-whatsapp" href="https://wa.me/905439779771?text=Merhaba%2C%20taksi%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile iletişime geç">☎</a>
+</body>
+</html>
